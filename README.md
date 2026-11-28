@@ -48,7 +48,7 @@
 
 | Проект | Что это | Стек |
 |---|---|---|
-| [**VertCut**](https://github.com/sulinetz/vertcut) · [сайт](https://sulinetz.github.io/vertcut/) | Длинное видео → вертикальные клипы: умный кроп, караоке-субтитры, внешний дубляж. Полностью локально | Python · FastAPI · ffmpeg · Whisper |
+| [**FrameShot**](https://github.com/sulinetz/frameshot) · [сайт](https://sulinetz.github.io/frameshot/) | Стримы, фильмы, YouTube и аниме → вертикальные клипы и петли WebM/GIF: разметка вебки, автосрез полос, караоке-субтитры, внешний дубляж. Локально | Python · FastAPI · ffmpeg · Whisper |
 | [**parser-alib**](https://github.com/sulinetz/parser-alib) | Рабочий стол заказов букиниста: импорт с Alib.ru, покупатели, статусы книг, экспорт в HTML и Outlook | React 19 · TanStack · Vite |
 | [**Букинист**](https://github.com/sulinetz/bukinist) · [bs-sputnik.ru](https://bs-sputnik.ru/) | Сайт букинистического магазина «Спутник» и аукционного дома Gagarinsquare | React · Vite · TypeScript |
 | [**Панорама Спорт**](https://github.com/sulinetz/panorama-sport) · [сайт](https://xn--80a0adbchel.xn--p1ai/) | Витрина спортивного магазина: лыжи, сноуборды, велосипеды, MMA | HTML · CSS · GitHub Pages |
