@@ -58,9 +58,19 @@
 
 ### Немного цифр
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sulinetz&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&locale=ru" alt="Статистика GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sulinetz&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&locale=ru" alt="Основные языки" />
+<p>
+  <a href="https://github.com/sulinetz?tab=repositories">
+    <img src="https://img.shields.io/github/stars/sulinetz?affiliations=OWNER&style=for-the-badge&logo=github&label=GitHub%20Stars&color=6366f1&labelColor=111827" alt="GitHub Stars" />
+  </a>
+  <a href="https://github.com/sulinetz?tab=followers">
+    <img src="https://img.shields.io/github/followers/sulinetz?style=for-the-badge&logo=github&label=Followers&color=1f2937&labelColor=111827" alt="Followers" />
+  </a>
+  <a href="https://github.com/sulinetz/frameshot/releases">
+    <img src="https://img.shields.io/github/v/release/sulinetz/frameshot?style=for-the-badge&label=FrameShot&color=10b981&labelColor=111827" alt="FrameShot Latest Release" />
+  </a>
+  <a href="https://github.com/sulinetz/frameshot/releases">
+    <img src="https://img.shields.io/github/downloads/sulinetz/frameshot/total?style=for-the-badge&label=Downloads&color=0ea5e9&labelColor=111827" alt="FrameShot Downloads" />
+  </a>
 </p>
 
 ### Вне кода
