@@ -48,7 +48,7 @@
 
 | Проект | Что это | Стек |
 |---|---|---|
-| [**FrameShot**](https://github.com/sulinetz/frameshot) · [сайт](https://sulinetz.github.io/frameshot/) | Стримы, фильмы, YouTube и аниме → вертикальные клипы и петли WebM/GIF: разметка вебки, автосрез полос, караоке-субтитры, внешний дубляж. Локально | Python · FastAPI · ffmpeg · Whisper |
+| [**FrameShot**](https://github.com/sulinetz/frameshot) · [сайт](https://sulinetz.github.io/frameshot/) | Бесплатная локальная замена OpusClip: вертикальные Shorts с караоке-субтитрами, 10-минутные 16:9 хайлайты фильмов/стримов через Whisper + DeepSeek, экспорт EDL и автопостинг в TikTok | Python · FastAPI · ffmpeg · Whisper |
 | [**parser-alib**](https://github.com/sulinetz/parser-alib) | Рабочий стол заказов букиниста: импорт с Alib.ru, покупатели, статусы книг, экспорт в HTML и Outlook | React 19 · TanStack · Vite |
 | [**Букинист**](https://github.com/sulinetz/bukinist) · [bs-sputnik.ru](https://bs-sputnik.ru/) | Сайт букинистического магазина «Спутник» и аукционного дома Gagarinsquare | React · Vite · TypeScript |
 | [**Панорама Спорт**](https://github.com/sulinetz/panorama-sport) · [сайт](https://xn--80a0adbchel.xn--p1ai/) | Витрина спортивного магазина: лыжи, сноуборды, велосипеды, MMA | HTML · CSS · GitHub Pages |
@@ -71,6 +71,12 @@
 - Снимаю на плёночную дальномерку 1959 года.
 - На даче выращиваю сортовые томаты и разбираюсь в русском авангарде. Не одновременно, но иногда совпадает.
 - Кофе — из гейзерки или рожка, красный «Жокей» как база. И полынный аромат.
+
+### Поддержать проекты / Support
+
+- **Boosty (карты РФ и зарубежные):** [boosty.to/frameshot](https://boosty.to/frameshot/donate)
+- **USDT (TRC-20 / Tron):** `TWLVMzu3WeXdoNQXwMpwZrRwSgKgct5aje`
+- **Telegram:** [@sulinetz](https://t.me/sulinetz)
 
 <p align="center"><i>Если рутину можно автоматизировать — я, скорее всего, уже открыл редактор.</i></p>
 
