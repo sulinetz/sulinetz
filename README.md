@@ -49,6 +49,7 @@
 | Проект | Что это | Стек |
 |---|---|---|
 | [**FrameShot**](https://github.com/sulinetz/frameshot) · [сайт](https://sulinetz.github.io/frameshot/) | Бесплатная локальная замена OpusClip: вертикальные Shorts с караоке-субтитрами, 10-минутные 16:9 хайлайты фильмов/стримов через Whisper + DeepSeek, экспорт EDL и автопостинг в TikTok | Python · FastAPI · ffmpeg · Whisper |
+| [**OpenLock**](https://github.com/sulinetz/openlock) · [сайт](https://openlock-five.vercel.app/) | Бесплатный open-source аналог relock.gg для Deadlock: персональный тренер, разбор матчей со «светофором» против Oracle+, 2D-карта смертей, билды, тир-лист и локальный аплоадер матчей | Next.js 16 · TypeScript · Tailwind |
 | [**parser-alib**](https://github.com/sulinetz/parser-alib) | Рабочий стол заказов букиниста: импорт с Alib.ru, покупатели, статусы книг, экспорт в HTML и Outlook | React 19 · TanStack · Vite |
 | [**Букинист**](https://github.com/sulinetz/bukinist) · [bs-sputnik.ru](https://bs-sputnik.ru/) | Сайт букинистического магазина «Спутник» и аукционного дома Gagarinsquare | React · Vite · TypeScript |
 | [**Панорама Спорт**](https://github.com/sulinetz/panorama-sport) · [сайт](https://xn--80a0adbchel.xn--p1ai/) | Витрина спортивного магазина: лыжи, сноуборды, велосипеды, MMA | HTML · CSS · GitHub Pages |
